@@ -1,0 +1,7 @@
+# Nothing sensitive exists in this project (no keys, no credentials,
+# no user data — all checking happens client-side in the browser).
+# These are OS / editor clutter only.
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
